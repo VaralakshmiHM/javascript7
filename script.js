@@ -1343,3 +1343,737 @@
 // Salary : ${employees11[i].salary}
 // `);
 // }
+
+
+
+
+
+//Task Day7
+
+
+// Task 1: Student Management System
+
+// let students = [
+//     {
+//         name: "Naveen",
+//         id: 101,
+//         mark: 85
+//     },
+//     {
+//         name: "John",
+//         id: 102,
+//         mark: 45
+//     },
+//     {
+//         name: "Arun",
+//         id: 103,
+//         mark: 25
+//     }
+// ];
+
+// console.log("All Students");
+// for (let student of students) {
+//     console.log(student);
+// }
+
+// console.log("Student Names");
+// for (let student of students) {
+//     console.log(student.name);
+// }
+
+// console.log("Student ID 102");
+// for (let student of students) {
+//     if (student.id === 102) {
+//         console.log(student);
+//     }
+// }
+
+// console.log("Passed Students");
+// for (let student of students) {
+//     if (student.mark >= 35) {
+//         console.log(student.name, "-", student.mark);
+//     }
+// }
+
+// console.log("Total Students");
+// console.log(students.length);
+
+
+
+
+// Task 2: Employee Salary System
+
+// let employees = [
+//     {
+//         name: "Naveen",
+//         salary: 30000
+//     },
+//     {
+//         name: "John",
+//         salary: 45000
+//     },
+//     {
+//         name: "Arun",
+//         salary: 60000
+//     }
+// ];
+
+// let highest = employees[0].salary;
+// let lowest = employees[0].salary;
+// let totalSalary = 0;
+
+// for (let employee of employees) {
+
+//     if (employee.salary > highest) {
+//         highest = employee.salary;
+//     }
+
+//     if (employee.salary < lowest) {
+//         lowest = employee.salary;
+//     }
+
+//     employee.salary = employee.salary + 5000;
+
+//     totalSalary = totalSalary + employee.salary;
+// }
+
+// console.log("Highest Salary");
+// console.log(highest);
+
+// console.log("Lowest Salary");
+// console.log(lowest);
+
+// console.log("Employees After Bonus");
+// console.log(employees);
+
+// console.log("Total Salary");
+// console.log(totalSalary);
+
+// console.log("Employees Above 40000");
+
+// for (let employee of employees) {
+//     if (employee.salary > 40000) {
+//         console.log(employee);
+//     }
+// }
+
+
+
+
+// Task 3: Shopping Cart
+
+// let products = [
+//     {
+//         name: "Laptop",
+//         price: 50000
+//     },
+//     {
+//         name: "Mouse",
+//         price: 500
+//     },
+//     {
+//         name: "Keyboard",
+//         price: 1500
+//     }
+// ];
+
+// console.log("Product Names");
+
+// for (let product of products) {
+//     console.log(product.name);
+// }
+
+// let totalBill = 0;
+
+// for (let product of products) {
+//     totalBill = totalBill + product.price;
+// }
+
+// console.log("Total Bill");
+// console.log(totalBill);
+
+// console.log("Search Product");
+
+// for (let product of products) {
+//     if (product.name === "Mouse") {
+//         console.log(product);
+//     }
+// }
+
+// let finalBill = 0;
+
+// console.log("After 10% Discount");
+
+// for (let product of products) {
+
+//     let discountPrice = product.price - (product.price * 10 / 100);
+
+//     console.log(product.name, discountPrice);
+
+//     finalBill = finalBill + discountPrice;
+// }
+
+// console.log("Final Bill");
+// console.log(finalBill);
+
+
+
+
+
+// Task 4: Bank Account
+
+// let account = {
+//     name: "Naveen",
+//     balance: 50000
+// };
+
+// account.balance = account.balance + 10000;
+
+// account.balance = account.balance - 5000;
+
+// console.log("Current Balance");
+// console.log(account.balance);
+
+// if (account.balance < 20000) {
+//     console.log("Balance Below 20000");
+// } else {
+//     console.log("Balance is Sufficient");
+// }
+
+// console.log("Account Details");
+// console.log(account);
+
+
+
+
+
+// Task 5: Company Login
+
+// let username = prompt("Enter Username");
+// let password = prompt("Enter Password");
+
+// if (username === "admin" && password === "1234") {
+//     console.log("Welcome");
+// } else {
+//     console.log("Invalid Username or Password");
+// }
+
+
+
+
+
+// Task 6: Traffic Signal
+
+// let signal = prompt("Enter Signal (Red, Yellow, Green)");
+
+// switch (signal.toLowerCase()) {
+//     case "red":
+//         console.log("Stop");
+//         break;
+
+//     case "yellow":
+//         console.log("Ready");
+//         break;
+
+//     case "green":
+//         console.log("Go");
+//         break;
+
+//     default:
+//         console.log("Invalid Signal");
+// }
+
+
+
+
+// Task 7: ATM Machine
+
+// let balance = 50000;
+
+// console.log("1. Balance");
+// console.log("2. Deposit");
+// console.log("3. Withdraw");
+// console.log("4. Exit");
+
+// let choice = Number(prompt("Enter Your Choice"));
+
+// switch (choice) {
+
+//     case 1:
+//         console.log("Current Balance: ₹" + balance);
+//         break;
+
+//     case 2:
+//         let deposit = Number(prompt("Enter Deposit Amount"));
+//         balance = balance + deposit;
+//         console.log("Amount Deposited Successfully");
+//         console.log("Current Balance: ₹" + balance);
+//         break;
+
+//     case 3:
+//         let withdraw = Number(prompt("Enter Withdraw Amount"));
+
+//         if (withdraw <= balance) {
+//             balance = balance - withdraw;
+//             console.log("Amount Withdrawn Successfully");
+//             console.log("Current Balance: ₹" + balance);
+//         } else {
+//             console.log("Insufficient Balance");
+//         }
+//         break;
+
+//     case 4:
+//         console.log("Thank You");
+//         break;
+
+//     default:
+//         console.log("Invalid Choice");
+// }
+
+
+
+
+// Task 8: Cricket Score Analysis
+
+// let score = [10, 25, 40, 60, 80, 100];
+
+// let highest = score[0];
+// let lowest = score[0];
+// let total = 0;
+
+// for (let i = 0; i < score.length; i++) {
+
+//     if (score[i] > highest) {
+//         highest = score[i];
+//     }
+
+//     if (score[i] < lowest) {
+//         lowest = score[i];
+//     }
+
+//     total = total + score[i];
+// }
+
+// let average = total / score.length;
+
+// console.log("Highest Score");
+// console.log(highest);
+
+// console.log("Lowest Score");
+// console.log(lowest);
+
+// console.log("Total Score");
+// console.log(total);
+
+// console.log("Average Score");
+// console.log(average);
+
+
+
+// Task 9: Movie Ticket Booking
+
+// let age = Number(prompt("Enter your age"));
+// let ticket = confirm("Do you want to book the ticket?");
+
+// if (ticket) {
+//     if (age >= 18) {
+//         console.log("Movie Ticket Booked");
+//     } else {
+//         console.log("Not Allowed");
+//     }
+// } else {
+//     console.log("Booking Cancelled");
+// }
+
+
+// Task 10: Hospital Appointment
+
+// let token = Number(prompt("Enter Token Number"));
+
+// switch (token) {
+//     case 1:
+//         console.log("Doctor A");
+//         break;
+
+//     case 2:
+//         console.log("Doctor B");
+//         break;
+
+//     case 3:
+//         console.log("Doctor C");
+//         break;
+
+//     default:
+//         console.log("Invalid Token");
+// }
+
+
+
+
+// Task 11: Array Method Practice
+
+// let fruits = ["Apple", "Orange", "Banana"];
+
+// console.log("Original Array");
+// console.log(fruits);
+
+// fruits.push("Mango");
+// console.log("After push()");
+// console.log(fruits);
+
+// fruits.pop();
+// console.log("After pop()");
+// console.log(fruits);
+
+// fruits.shift();
+// console.log("After shift()");
+// console.log(fruits);
+
+// fruits.unshift("Grapes");
+// console.log("After unshift()");
+// console.log(fruits);
+
+// fruits.splice(1, 1, "Pineapple");
+// console.log("After splice()");
+// console.log(fruits);
+
+// let newFruits = fruits.slice(0, 2);
+// console.log("After slice()");
+// console.log(newFruits);
+
+// console.log("Original Array");
+// console.log(fruits);
+
+
+
+
+
+// Task 12: Higher Order Methods
+
+// let employees = [
+//     {
+//         name: "A",
+//         salary: 20000
+//     },
+//     {
+//         name: "B",
+//         salary: 35000
+//     },
+//     {
+//         name: "C",
+//         salary: 50000
+//     },
+//     {
+//         name: "D",
+//         salary: 70000
+//     }
+// ];
+
+// let bonusSalary = employees.map(function(employee) {
+//     return {
+//         name: employee.name,
+//         salary: employee.salary + 5000
+//     };
+// });
+
+// console.log("Salary After Bonus");
+// console.log(bonusSalary);
+
+// let salaryAbove30000 = employees.filter(function(employee) {
+//     return employee.salary > 30000;
+// });
+
+// console.log("Salary Greater Than 30000");
+// console.log(salaryAbove30000);
+
+// let salary50000 = employees.find(function(employee) {
+//     return employee.salary === 50000;
+// });
+
+// console.log("Employee Salary 50000");
+// console.log(salary50000);
+
+// let totalSalary = employees.reduce(function(total, employee) {
+//     return total + employee.salary;
+// }, 0);
+
+// console.log("Total Salary");
+// console.log(totalSalary);
+
+// let moreThan60000 = employees.some(function(employee) {
+//     return employee.salary > 60000;
+// });
+
+// console.log("Any Employee Salary > 60000");
+// console.log(moreThan60000);
+
+// let greaterThan15000 = employees.every(function(employee) {
+//     return employee.salary > 15000;
+// });
+
+// console.log("Every Employee Salary > 15000");
+// console.log(greaterThan15000);
+
+
+
+// Task 13: String Practice
+
+// let company = " Stackly IT ";
+
+// console.log("Original String");
+// console.log(company);
+
+// console.log("Uppercase");
+// console.log(company.toUpperCase());
+
+// console.log("Lowercase");
+// console.log(company.toLowerCase());
+
+// console.log("Trim Spaces");
+// console.log(company.trim());
+
+// console.log("Replace IT with Software");
+// console.log(company.replace("IT", "Software"));
+
+// console.log("Check Stackly Exists");
+// console.log(company.includes("Stackly"));
+
+// console.log("Split String");
+// console.log(company.trim().split(" "));
+
+
+
+
+// Task 14: Digital Clock
+
+// let timer = setInterval(function () {
+
+//     let now = new Date();
+
+//     console.log(now.toLocaleTimeString());
+
+// }, 1000);
+
+// setTimeout(function () {
+
+//     clearInterval(timer);
+
+//     console.log("Clock Stopped");
+
+// }, 10000);
+
+
+
+
+// Task 15: Fake Store API
+
+// fetch("https://fakestoreapi.com/products")
+// .then(function (response) {
+//     return response.json();
+// })
+// .then(function (products) {
+
+//     console.log("All Product Titles");
+
+//     products.forEach(function (product) {
+//         console.log(product.title);
+//     });
+
+//     console.log("Only Prices");
+
+//     products.forEach(function (product) {
+//         console.log(product.price);
+//     });
+
+//     console.log("Products Price Greater Than 100");
+
+//     products.forEach(function (product) {
+//         if (product.price > 100) {
+//             console.log(product.title, product.price);
+//         }
+//     });
+
+//     console.log("Total Products");
+//     console.log(products.length);
+
+//     console.log("Category Names");
+
+//     products.forEach(function (product) {
+//         console.log(product.category);
+//     });
+
+// })
+// .catch(function (error) {
+//     console.log(error);
+// });
+
+
+//final challenge
+
+let employees = [
+  { id: 101, name: "Naveen", department: "HR", salary: 35000 },
+  { id: 102, name: "John", department: "IT", salary: 55000 },
+  { id: 103, name: "Arun", department: "Finance", salary: 45000 },
+  { id: 104, name: "Rahul", department: "Testing", salary: 60000 },
+  { id: 105, name: "Priya", department: "Sales", salary: 30000 }
+];
+
+function viewEmployees() {
+  console.log("===== Employee List =====");
+  employees.forEach(emp => {
+    console.log(emp);
+  });
+}
+
+function searchEmployee(id) {
+  let emp = employees.find(e => e.id === id);
+
+  if (emp) {
+    console.log("Employee Found");
+    console.log(emp);
+  } else {
+    console.log("Employee Not Found");
+  }
+}
+
+function addBonus(amount) {
+  employees.forEach(emp => {
+    emp.bonus = amount;
+    emp.totalSalary = emp.salary + amount;
+  });
+
+  console.log("Bonus Added Successfully");
+  console.log(employees);
+}
+
+function highestSalary() {
+  let highest = employees.reduce((a, b) =>
+    a.salary > b.salary ? a : b
+  );
+
+  console.log("Highest Salary Employee");
+  console.log(highest);
+}
+
+function lowestSalary() {
+  let lowest = employees.reduce((a, b) =>
+    a.salary < b.salary ? a : b
+  );
+
+  console.log("Lowest Salary Employee");
+  console.log(lowest);
+}
+
+function totalSalary() {
+  let total = employees.reduce((sum, emp) => sum + emp.salary, 0);
+  console.log("Total Salary = ₹" + total);
+}
+
+function salaryAbove40000() {
+  let result = employees.filter(emp => emp.salary > 40000);
+  console.log("Employees Salary Above ₹40,000");
+  console.log(result);
+}
+
+function employeeReport() {
+  let report = employees.map(emp =>
+    `${emp.name} | ${emp.department} | ₹${emp.salary}`
+  );
+
+  console.log("===== Employee Report =====");
+  report.forEach(r => console.log(r));
+}
+
+function currentDateTime() {
+  let today = new Date();
+
+  console.log("Current Date :", today.toLocaleDateString());
+  console.log("Current Time :", today.toLocaleTimeString());
+}
+
+function fetchEmployees() {
+  fetch("https://jsonplaceholder.typicode.com/users")
+    .then(response => response.json())
+    .then(data => {
+      console.log("Employee Data From API");
+      console.log(data);
+    })
+    .catch(error => console.log(error));
+}
+
+function performTask(callback) {
+  callback();
+}
+
+let choice = Number(prompt(
+`===== Employee Payroll System =====
+
+1. View Employees
+2. Search Employee by ID
+3. Add Bonus
+4. Highest Salary
+5. Lowest Salary
+6. Total Salary
+7. Salary Above ₹40,000
+8. Employee Report
+9. Current Date & Time
+10. Fetch Employee Data(API)
+11. Exit
+
+Enter Choice`
+));
+
+switch (choice) {
+  case 1:
+    performTask(viewEmployees);
+    break;
+
+  case 2:
+    let id = Number(prompt("Enter Employee ID"));
+    performTask(function () {
+      searchEmployee(id);
+    });
+    break;
+
+  case 3:
+    let bonus = Number(prompt("Enter Bonus Amount"));
+    performTask(function () {
+      addBonus(bonus);
+    });
+    break;
+
+  case 4:
+    performTask(highestSalary);
+    break;
+
+  case 5:
+    performTask(lowestSalary);
+    break;
+
+  case 6:
+    performTask(totalSalary);
+    break;
+
+  case 7:
+    performTask(salaryAbove40000);
+    break;
+
+  case 8:
+    performTask(employeeReport);
+    break;
+
+  case 9:
+    performTask(currentDateTime);
+    break;
+
+  case 10:
+    performTask(fetchEmployees);
+    break;
+
+  case 11:
+    console.log("Thank You...");
+    break;
+
+  default:
+    console.log("Invalid Choice");
+}
