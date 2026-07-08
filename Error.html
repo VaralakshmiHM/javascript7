@@ -1,0 +1,39 @@
+<script>
+const container = document.querySelector(".products");
+
+fetch("https://fakestoreapi.com/products")
+.then(function(response){
+
+    if(response.ok){
+        return response.json();
+    }
+    else{
+        throw new Error("Unable to Load Products");
+    }
+
+})
+.then(function(products){
+
+    products.forEach(function(product){
+
+        container.innerHTML += `
+            <div class="product-card">
+                <h3>${product.title}</h3>
+                <p>Price : ₹${product.price}</p>
+            </div>
+        `;
+
+    });
+
+})
+.catch(function(){
+
+    container.innerHTML = `
+        <div class="product-card">
+            <h2>Unable to Load Products</h2>
+            <p>Please try again later.</p>
+        </div>
+    `;
+
+});
+</script>

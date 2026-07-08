@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Product Category</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Product Store</h1>
+
+    <div class="products"></div>
+
+    <script>
+        const products = [
+            {name:"Laptop", price:55000, category:"Electronics"},
+            {name:"Mobile", price:25000, category:"Electronics"},
+            {name:"Headphones", price:2500, category:"Electronics"},
+            {name:"Keyboard", price:1500, category:"Accessories"},
+            {name:"Mouse", price:900, category:"Accessories"},
+            {name:"Monitor", price:15000, category:"Electronics"},
+            {name:"Printer", price:8000, category:"Electronics"},
+            {name:"Tablet", price:20000, category:"Electronics"},
+            {name:"Camera", price:45000, category:"Electronics"},
+            {name:"Speaker", price:3500, category:"Electronics"},
+            {name:"Smart Watch", price:6000, category:"Wearables"},
+            {name:"Power Bank", price:1200, category:"Accessories"},
+            {name:"USB Drive", price:700, category:"Storage"},
+            {name:"SSD", price:5500, category:"Storage"},
+            {name:"Hard Disk", price:4000, category:"Storage"},
+            {name:"Router", price:2800, category:"Networking"},
+            {name:"Projector", price:30000, category:"Electronics"},
+            {name:"Gaming Chair", price:12000, category:"Furniture"},
+            {name:"Microphone", price:3000, category:"Audio"},
+            {name:"Webcam", price:2200, category:"Accessories"}
+        ];
+
+        const productContainer = document.querySelector(".products");
+
+        products.forEach(function(product) {
+            productContainer.innerHTML += `
+                <div class="product-card">
+                    <h3>${product.name}</h3>
+                    <p>Category : ${product.category}</p>
+                    <p>Price : ₹${product.price}</p>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+</html>

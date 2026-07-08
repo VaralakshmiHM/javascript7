@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Count</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Product Store</h1>
+
+    <h2 id="productCount">Loading...</h2>
+
+    <div class="products"></div>
+
+    <script>
+        const productsContainer = document.querySelector(".products");
+const productCount = document.querySelector("#productCount");
+
+fetch("https://fakestoreapi.com/products")
+
+.then(function(response){
+    return response.json();
+})
+
+.then(function(products){
+
+    productCount.textContent = `Total Products : ${products.length}`;
+
+    products.forEach(function(product){
+
+        productsContainer.innerHTML += `
+
+        <div class="product-card">
+
+            <img src="${product.image}" alt="${product.title}">
+
+            <h3>${product.title}</h3>
+
+            <p>$${product.price}</p>
+
+        </div>
+
+        `;
+
+    });
+
+})
+
+.catch(function(){
+
+    productCount.textContent = "Unable to Load Products";
+
+    productsContainer.innerHTML =
+    `<h2> Error Loading Products</h2>`;
+
+});
+    </script>
+
+</body>
+</html>

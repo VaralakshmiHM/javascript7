@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display Product Rating</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Product Ratings</h1>
+
+    <div class="products"></div>
+
+    <script>
+        const products = [
+            {
+                name: "Laptop",
+                price: 55000,
+                category: "Electronics",
+                rating: { rate: 4.8, count: 120 }
+            },
+            {
+                name: "Mobile",
+                price: 25000,
+                category: "Electronics",
+                rating: { rate: 4.6, count: 95 }
+            },
+            {
+                name: "Headphones",
+                price: 2500,
+                category: "Electronics",
+                rating: { rate: 4.4, count: 80 }
+            },
+            {
+                name: "Keyboard",
+                price: 1500,
+                category: "Accessories",
+                rating: { rate: 4.2, count: 65 }
+            },
+            {
+                name: "Mouse",
+                price: 900,
+                category: "Accessories",
+                rating: { rate: 4.5, count: 110 }
+            },
+            {
+                name: "Monitor",
+                price: 15000,
+                category: "Electronics",
+                rating: { rate: 4.7, count: 75 }
+            },
+            {
+                name: "Printer",
+                price: 8000,
+                category: "Electronics",
+                rating: { rate: 4.3, count: 50 }
+            },
+            {
+                name: "Tablet",
+                price: 20000,
+                category: "Electronics",
+                rating: { rate: 4.6, count: 70 }
+            },
+            {
+                name: "Camera",
+                price: 45000,
+                category: "Electronics",
+                rating: { rate: 4.9, count: 40 }
+            },
+            {
+                name: "Speaker",
+                price: 3500,
+                category: "Electronics",
+                rating: { rate: 4.4, count: 88 }
+            }
+        ];
+
+        const container = document.querySelector(".products");
+
+        products.forEach(product => {
+            container.innerHTML += `
+                <div class="product-card">
+                    <h3>${product.name}</h3>
+                    <p>Category : ${product.category}</p>
+                    <p>Price : ₹${product.price}</p>
+                    <p>Rating : ⭐ ${product.rating.rate}</p>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+</html>

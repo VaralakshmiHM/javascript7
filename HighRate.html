@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highest Rated Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Highest Rated Product</h1>
+
+    <div class="products"></div>
+
+    <script>
+        const products = [
+            {
+                title: "Laptop",
+                price: 55000,
+                rating: { rate: 4.8, count: 120 }
+            },
+            {
+                title: "Mobile",
+                price: 25000,
+                rating: { rate: 4.6, count: 95 }
+            },
+            {
+                title: "Headphones",
+                price: 2500,
+                rating: { rate: 4.4, count: 80 }
+            },
+            {
+                title: "Keyboard",
+                price: 1500,
+                rating: { rate: 4.2, count: 65 }
+            },
+            {
+                title: "Mouse",
+                price: 900,
+                rating: { rate: 4.5, count: 110 }
+            },
+            {
+                title: "Camera",
+                price: 45000,
+                rating: { rate: 4.9, count: 75 }
+            }
+        ];
+
+        const container = document.querySelector(".products");
+
+        let highestRated = products[0];
+
+        products.forEach(product => {
+            if (product.rating.rate > highestRated.rating.rate) {
+                highestRated = product;
+            }
+        });
+
+        container.innerHTML = `
+            <div class="product-card">
+                <h3>${highestRated.title}</h3>
+                <p>Price : ₹${highestRated.price}</p>
+                <p>Rating :  ${highestRated.rating.rate}</p>
+            </div>
+        `;
+    </script>
+
+</body>
+</html>

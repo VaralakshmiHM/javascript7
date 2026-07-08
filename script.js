@@ -1910,170 +1910,318 @@
 
 //final challenge
 
-let employees = [
-  { id: 101, name: "Naveen", department: "HR", salary: 35000 },
-  { id: 102, name: "John", department: "IT", salary: 55000 },
-  { id: 103, name: "Arun", department: "Finance", salary: 45000 },
-  { id: 104, name: "Rahul", department: "Testing", salary: 60000 },
-  { id: 105, name: "Priya", department: "Sales", salary: 30000 }
-];
+// let employees = [
+//   { id: 101, name: "Naveen", department: "HR", salary: 35000 },
+//   { id: 102, name: "John", department: "IT", salary: 55000 },
+//   { id: 103, name: "Arun", department: "Finance", salary: 45000 },
+//   { id: 104, name: "Rahul", department: "Testing", salary: 60000 },
+//   { id: 105, name: "Priya", department: "Sales", salary: 30000 }
+// ];
 
-function viewEmployees() {
-  console.log("===== Employee List =====");
-  employees.forEach(emp => {
-    console.log(emp);
-  });
-}
+// function viewEmployees() {
+//   console.log("===== Employee List =====");
+//   employees.forEach(emp => {
+//     console.log(emp);
+//   });
+// }
 
-function searchEmployee(id) {
-  let emp = employees.find(e => e.id === id);
+// function searchEmployee(id) {
+//   let emp = employees.find(e => e.id === id);
 
-  if (emp) {
-    console.log("Employee Found");
-    console.log(emp);
-  } else {
-    console.log("Employee Not Found");
-  }
-}
+//   if (emp) {
+//     console.log("Employee Found");
+//     console.log(emp);
+//   } else {
+//     console.log("Employee Not Found");
+//   }
+// }
 
-function addBonus(amount) {
-  employees.forEach(emp => {
-    emp.bonus = amount;
-    emp.totalSalary = emp.salary + amount;
-  });
+// function addBonus(amount) {
+//   employees.forEach(emp => {
+//     emp.bonus = amount;
+//     emp.totalSalary = emp.salary + amount;
+//   });
 
-  console.log("Bonus Added Successfully");
-  console.log(employees);
-}
+//   console.log("Bonus Added Successfully");
+//   console.log(employees);
+// }
 
-function highestSalary() {
-  let highest = employees.reduce((a, b) =>
-    a.salary > b.salary ? a : b
-  );
+// function highestSalary() {
+//   let highest = employees.reduce((a, b) =>
+//     a.salary > b.salary ? a : b
+//   );
 
-  console.log("Highest Salary Employee");
-  console.log(highest);
-}
+//   console.log("Highest Salary Employee");
+//   console.log(highest);
+// }
 
-function lowestSalary() {
-  let lowest = employees.reduce((a, b) =>
-    a.salary < b.salary ? a : b
-  );
+// function lowestSalary() {
+//   let lowest = employees.reduce((a, b) =>
+//     a.salary < b.salary ? a : b
+//   );
 
-  console.log("Lowest Salary Employee");
-  console.log(lowest);
-}
+//   console.log("Lowest Salary Employee");
+//   console.log(lowest);
+// }
 
-function totalSalary() {
-  let total = employees.reduce((sum, emp) => sum + emp.salary, 0);
-  console.log("Total Salary = ₹" + total);
-}
+// function totalSalary() {
+//   let total = employees.reduce((sum, emp) => sum + emp.salary, 0);
+//   console.log("Total Salary = ₹" + total);
+// }
 
-function salaryAbove40000() {
-  let result = employees.filter(emp => emp.salary > 40000);
-  console.log("Employees Salary Above ₹40,000");
-  console.log(result);
-}
+// function salaryAbove40000() {
+//   let result = employees.filter(emp => emp.salary > 40000);
+//   console.log("Employees Salary Above ₹40,000");
+//   console.log(result);
+// }
 
-function employeeReport() {
-  let report = employees.map(emp =>
-    `${emp.name} | ${emp.department} | ₹${emp.salary}`
-  );
+// function employeeReport() {
+//   let report = employees.map(emp =>
+//     `${emp.name} | ${emp.department} | ₹${emp.salary}`
+//   );
 
-  console.log("===== Employee Report =====");
-  report.forEach(r => console.log(r));
-}
+//   console.log("===== Employee Report =====");
+//   report.forEach(r => console.log(r));
+// }
 
-function currentDateTime() {
-  let today = new Date();
+// function currentDateTime() {
+//   let today = new Date();
 
-  console.log("Current Date :", today.toLocaleDateString());
-  console.log("Current Time :", today.toLocaleTimeString());
-}
+//   console.log("Current Date :", today.toLocaleDateString());
+//   console.log("Current Time :", today.toLocaleTimeString());
+// }
 
-function fetchEmployees() {
-  fetch("https://jsonplaceholder.typicode.com/users")
-    .then(response => response.json())
-    .then(data => {
-      console.log("Employee Data From API");
-      console.log(data);
-    })
-    .catch(error => console.log(error));
-}
+// function fetchEmployees() {
+//   fetch("https://jsonplaceholder.typicode.com/users")
+//     .then(response => response.json())
+//     .then(data => {
+//       console.log("Employee Data From API");
+//       console.log(data);
+//     })
+//     .catch(error => console.log(error));
+// }
 
-function performTask(callback) {
-  callback();
-}
+// function performTask(callback) {
+//   callback();
+// }
 
-let choice = Number(prompt(
-`===== Employee Payroll System =====
+// let choice = Number(prompt(
+// `===== Employee Payroll System =====
 
-1. View Employees
-2. Search Employee by ID
-3. Add Bonus
-4. Highest Salary
-5. Lowest Salary
-6. Total Salary
-7. Salary Above ₹40,000
-8. Employee Report
-9. Current Date & Time
-10. Fetch Employee Data(API)
-11. Exit
+// 1. View Employees
+// 2. Search Employee by ID
+// 3. Add Bonus
+// 4. Highest Salary
+// 5. Lowest Salary
+// 6. Total Salary
+// 7. Salary Above ₹40,000
+// 8. Employee Report
+// 9. Current Date & Time
+// 10. Fetch Employee Data(API)
+// 11. Exit
 
-Enter Choice`
-));
+// Enter Choice`
+// ));
 
-switch (choice) {
-  case 1:
-    performTask(viewEmployees);
-    break;
+// switch (choice) {
+//   case 1:
+//     performTask(viewEmployees);
+//     break;
 
-  case 2:
-    let id = Number(prompt("Enter Employee ID"));
-    performTask(function () {
-      searchEmployee(id);
+//   case 2:
+//     let id = Number(prompt("Enter Employee ID"));
+//     performTask(function () {
+//       searchEmployee(id);
+//     });
+//     break;
+
+//   case 3:
+//     let bonus = Number(prompt("Enter Bonus Amount"));
+//     performTask(function () {
+//       addBonus(bonus);
+//     });
+//     break;
+
+//   case 4:
+//     performTask(highestSalary);
+//     break;
+
+//   case 5:
+//     performTask(lowestSalary);
+//     break;
+
+//   case 6:
+//     performTask(totalSalary);
+//     break;
+
+//   case 7:
+//     performTask(salaryAbove40000);
+//     break;
+
+//   case 8:
+//     performTask(employeeReport);
+//     break;
+
+//   case 9:
+//     performTask(currentDateTime);
+//     break;
+
+//   case 10:
+//     performTask(fetchEmployees);
+//     break;
+
+//   case 11:
+//     console.log("Thank You...");
+//     break;
+
+//   default:
+//     console.log("Invalid Choice");
+// }
+
+
+
+const productsContainer = document.querySelector(".products");
+const searchBox = document.querySelector("#searchBox");
+const categoryFilter = document.querySelector("#categoryFilter");
+const productCount = document.querySelector("#productCount");
+
+let allProducts = [];
+
+// Fetch Products
+fetch("https://fakestoreapi.com/products")
+
+.then(function(response){
+
+    if(response.ok){
+        return response.json();
+    }
+    else{
+        throw new Error("Unable to Load Products");
+    }
+
+})
+
+.then(function(products){
+
+    allProducts = products;
+
+    displayProducts(allProducts);
+
+})
+
+.catch(function(){
+
+    productsContainer.innerHTML = `
+        <div class="error">
+            <h2> Unable to Load Products</h2>
+            <p>Please try again later.</p>
+        </div>
+    `;
+
+});
+
+
+// Display Products
+function displayProducts(products){
+
+    productsContainer.innerHTML = "";
+
+    productCount.textContent =
+    `Total Products : ${products.length}`;
+
+    products.forEach(function(product){
+
+        productsContainer.innerHTML += `
+
+        <div class="product-card">
+
+            <img src="${product.image}" alt="${product.title}">
+
+            <h3>${product.title}</h3>
+
+            <p class="category">
+                Category : ${product.category}
+            </p>
+
+            <p class="price">
+                ₹${Math.round(product.price * 85)}
+            </p>
+
+            <p class="rating">
+                ⭐ ${product.rating.rate}
+            </p>
+
+            <button class="buy-btn">
+                Buy Now
+            </button>
+
+        </div>
+
+        `;
+
     });
-    break;
 
-  case 3:
-    let bonus = Number(prompt("Enter Bonus Amount"));
-    performTask(function () {
-      addBonus(bonus);
-    });
-    break;
-
-  case 4:
-    performTask(highestSalary);
-    break;
-
-  case 5:
-    performTask(lowestSalary);
-    break;
-
-  case 6:
-    performTask(totalSalary);
-    break;
-
-  case 7:
-    performTask(salaryAbove40000);
-    break;
-
-  case 8:
-    performTask(employeeReport);
-    break;
-
-  case 9:
-    performTask(currentDateTime);
-    break;
-
-  case 10:
-    performTask(fetchEmployees);
-    break;
-
-  case 11:
-    console.log("Thank You...");
-    break;
-
-  default:
-    console.log("Invalid Choice");
 }
+// Search Product
+searchBox.addEventListener("keyup", function () {
+
+    let searchValue = searchBox.value.toLowerCase();
+
+    let filteredProducts = allProducts.filter(function (product) {
+
+        return product.title.toLowerCase().includes(searchValue);
+
+    });
+
+    // category filter if selected
+    let selectedCategory = categoryFilter.value;
+
+    if (selectedCategory !== "all") {
+
+        filteredProducts = filteredProducts.filter(function (product) {
+
+            return product.category === selectedCategory;
+
+        });
+
+    }
+
+    displayProducts(filteredProducts);
+
+});
+
+
+// Filter by Category
+categoryFilter.addEventListener("change", function () {
+
+    let selectedCategory = categoryFilter.value;
+
+    let filteredProducts = allProducts;
+
+    // Category Filter
+    if (selectedCategory !== "all") {
+
+        filteredProducts = filteredProducts.filter(function (product) {
+
+            return product.category === selectedCategory;
+
+        });
+
+    }
+
+    // Search Filter
+    let searchValue = searchBox.value.toLowerCase();
+
+    if (searchValue !== "") {
+
+        filteredProducts = filteredProducts.filter(function (product) {
+
+            return product.title.toLowerCase().includes(searchValue);
+
+        });
+
+    }
+
+    displayProducts(filteredProducts);
+
+});

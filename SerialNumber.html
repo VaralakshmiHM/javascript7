@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Serial Number</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Product List</h1>
+
+    <div class="products"></div>
+
+    <script>
+        const products = [
+            {title:"Laptop", price:55000},
+            {title:"Mobile", price:25000},
+            {title:"Headphones", price:2500},
+            {title:"Keyboard", price:1500},
+            {title:"Mouse", price:900},
+            {title:"Monitor", price:15000},
+            {title:"Printer", price:8000},
+            {title:"Tablet", price:20000},
+            {title:"Camera", price:45000},
+            {title:"Speaker", price:3500}
+        ];
+
+        const container = document.querySelector(".products");
+
+        products.forEach((product, index) => {
+            container.innerHTML += `
+                <div class="product-card">
+                    <h3>Product ${index + 1}</h3>
+                    <p>${product.title}</p>
+                    <p>Price : ₹${product.price}</p>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+</html>

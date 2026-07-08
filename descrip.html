@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Long Description</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Product Descriptions</h1>
+
+    <div class="products"></div>
+
+    <script>
+        const products = [
+            {
+                title: "Laptop",
+                price: 55000,
+                description: "A high-performance laptop with a powerful processor, 16GB RAM, 512GB SSD, Full HD display, long battery life, backlit keyboard, and premium build quality for professionals and students."
+            },
+            {
+                title: "Mobile",
+                price: 25000,
+                description: "A smartphone with AMOLED display, 5G support, 128GB storage, and an excellent camera."
+            },
+            {
+                title: "Headphones",
+                price: 2500,
+                description: "Wireless Bluetooth headphones with noise cancellation, crystal-clear sound quality, long-lasting battery backup, comfortable ear cushions, and a lightweight design for everyday use."
+            }
+        ];
+
+        const container = document.querySelector(".products");
+
+        products.forEach(product => {
+
+            let description = product.description;
+
+            if (description.length > 100) {
+                description = description.substring(0, 100) + " Read More...";
+            }
+
+            container.innerHTML += `
+                <div class="product-card">
+                    <h3>${product.title}</h3>
+                    <p>${description}</p>
+                    <p>Price : ₹${product.price}</p>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+</html>

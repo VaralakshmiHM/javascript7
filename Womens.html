@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women's Clothing Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Women's Clothing Products</h1>
+
+    <div class="products"></div>
+
+    <script>
+        const products = [
+            {title:"Casual Shirt", price:999, category:"men's clothing"},
+            {title:"Formal Shirt", price:1499, category:"men's clothing"},
+            {title:"T-Shirt", price:799, category:"men's clothing"},
+            {title:"Jeans", price:1999, category:"men's clothing"},
+            {title:"Jacket", price:2999, category:"men's clothing"},
+
+            {title:"Dress", price:2499, category:"women's clothing"},
+            {title:"Skirt", price:1599, category:"women's clothing"},
+            {title:"Handbag", price:1899, category:"women's clothing"},
+            {title:"Heels", price:2799, category:"women's clothing"},
+            {title:"Top", price:899, category:"women's clothing"},
+
+            {title:"Gold Necklace", price:25000, category:"jewelery"},
+            {title:"Diamond Ring", price:45000, category:"jewelery"},
+            {title:"Laptop", price:55000, category:"electronics"},
+            {title:"Mobile", price:25000, category:"electronics"}
+        ];
+
+        const container = document.querySelector(".products");
+
+        const womensProducts = products.filter(product =>
+            product.category === "women's clothing"
+        );
+
+        womensProducts.forEach(product => {
+            container.innerHTML += `
+                <div class="product-card">
+                    <h3>${product.title}</h3>
+                    <p>Category : ${product.category}</p>
+                    <p>Price : ₹${product.price}</p>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+</html>

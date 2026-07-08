@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Electronics Products</h1>
+
+    <div class="products"></div>
+
+    <script>
+        const products = [
+            {title:"Laptop", price:55000, category:"electronics"},
+            {title:"Mobile", price:25000, category:"electronics"},
+            {title:"Headphones", price:2500, category:"electronics"},
+            {title:"Keyboard", price:1500, category:"accessories"},
+            {title:"Mouse", price:900, category:"accessories"},
+            {title:"Monitor", price:15000, category:"electronics"},
+            {title:"Printer", price:8000, category:"electronics"},
+            {title:"Tablet", price:20000, category:"electronics"},
+            {title:"Camera", price:45000, category:"electronics"},
+            {title:"Speaker", price:3500, category:"electronics"},
+            {title:"Smart Watch", price:6000, category:"wearables"},
+            {title:"Power Bank", price:1200, category:"accessories"},
+            {title:"USB Drive", price:700, category:"storage"},
+            {title:"SSD", price:5500, category:"storage"},
+            {title:"Hard Disk", price:4000, category:"storage"},
+            {title:"Router", price:2800, category:"networking"},
+            {title:"Projector", price:30000, category:"electronics"},
+            {title:"Gaming Chair", price:12000, category:"furniture"},
+            {title:"Microphone", price:3000, category:"audio"},
+            {title:"Webcam", price:2200, category:"accessories"}
+        ];
+
+        const container = document.querySelector(".products");
+
+        const electronicsProducts = products.filter(product =>
+            product.category === "electronics"
+        );
+
+        electronicsProducts.forEach(product => {
+            container.innerHTML += `
+                <div class="product-card">
+                    <h3>${product.title}</h3>
+                    <p>Category : ${product.category}</p>
+                    <p>Price : ₹${product.price}</p>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+</html>

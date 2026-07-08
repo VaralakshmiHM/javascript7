@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Last 5 Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Last 5 Products</h1>
+
+    <div class="products"></div>
+
+    <script>
+        const products = [
+            {title:"Laptop", price:55000, category:"electronics"},
+            {title:"Mobile", price:25000, category:"electronics"},
+            {title:"Headphones", price:2500, category:"electronics"},
+            {title:"Keyboard", price:1500, category:"electronics"},
+            {title:"Mouse", price:900, category:"electronics"},
+            {title:"Monitor", price:15000, category:"electronics"},
+            {title:"Printer", price:8000, category:"electronics"},
+            {title:"Tablet", price:20000, category:"electronics"},
+            {title:"Camera", price:45000, category:"electronics"},
+            {title:"Speaker", price:3500, category:"electronics"}
+        ];
+
+        const container = document.querySelector(".products");
+
+        const lastFiveProducts = products.slice(-5);
+
+        lastFiveProducts.forEach(product => {
+            container.innerHTML += `
+                <div class="product-card">
+                    <h3>${product.title}</h3>
+                    <p>Category : ${product.category}</p>
+                    <p>Price : ₹${product.price}</p>
+                </div>
+            `;
+        });
+    </script>
+
+</body>
+</html>
